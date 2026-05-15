@@ -1,0 +1,33 @@
+# ============================================
+# Pipeline de Detección de Zonas de Alto Riesgo Vial
+# Dependencias Python 3.12
+# ============================================
+ 
+# --- Procesamiento de datos ---
+pandas==2.2.3
+numpy==1.26.4
+ 
+# --- Apache Spark ---
+pyspark==3.5.3
+ 
+# --- Kafka ---
+kafka-python-ng==2.2.3
+confluent-kafka==2.6.0
+ 
+# --- MongoDB ---
+pymongo==4.10.1
+ 
+# --- Dashboard ---
+streamlit==1.40.2
+streamlit-folium==0.23.2
+folium==0.18.0
+plotly==5.24.1
+ 
+# --- Utilidades ---
+python-dotenv==1.0.1
+tqdm==4.67.0
+ 
+# --- Notebook (exploración) ---
+jupyter==1.1.1
+matplotlib==3.9.2
+seaborn==0.13.2
